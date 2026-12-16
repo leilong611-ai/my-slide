@@ -1,6 +1,10 @@
 # my-slide
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A starter workspace for creating React slide decks with OpenSlide. It includes a getting-started deck you can run locally. Each slide lives under `slides/<id>/index.tsx` and default-exports an array of page components. The `@open-slide/core` runtime handles layout, scaling, navigation, thumbnails, and fullscreen play mode — you just write the pages.
+
+> This project uses **npm** (`package-lock.json`) as its package manager. Template and tooling are based on [OpenSlide](https://github.com/1weiho/open-slide) (MIT).
 
 ## Getting started
 
